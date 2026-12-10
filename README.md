@@ -12,7 +12,7 @@ track of the CoinGecko × Superteam Solana hackathon (1–15 Dec 2026).
 ## Quickstart
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/lcl1833886813-ctrl/longtail-diligence-agent.git
 cd longtail-diligence-agent
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
